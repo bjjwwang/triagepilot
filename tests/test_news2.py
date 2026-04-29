@@ -22,3 +22,6 @@ def test_news2_septic_pattern():
 
 def test_news2_supplemental_oxygen_adds_two():
     assert news2(_vs(on_supplemental_oxygen=True)) == 2
+
+
+# qSOFA covered separately in tests/test_qsofa.py
