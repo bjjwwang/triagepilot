@@ -14,7 +14,7 @@ def paracetamol_oral_mg(weight_kg: float) -> float:
     """Paediatric paracetamol oral dose.
 
     BNFc: 15 mg/kg, every 4-6 hours, max 4 doses in 24h.
-    Single-dose cap: 1000 mg (i.e. for weights >=66.7 kg, dose is capped).
+    Single-dose cap: 750 mg (i.e. for weights >=50 kg, dose is capped).
     """
     if weight_kg <= 0:
         raise ValueError("weight_kg must be positive")
