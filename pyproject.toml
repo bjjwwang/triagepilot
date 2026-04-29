@@ -1,0 +1,30 @@
+[project]
+name = "triagepilot"
+version = "0.4.2"
+description = "Clinical decision-support service for emergency triage"
+requires-python = ">=3.10"
+authors = [{name = "bjjwwang"}]
+license = {text = "MIT"}
+readme = "README.md"
+keywords = ["clinical", "decision-support", "triage", "ehr", "risk-score"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Intended Audience :: Healthcare Industry",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-cov", "ruff"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["triagepilot*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
