@@ -37,6 +37,7 @@ class VitalSigns:
     heart_rate: int
     temperature_c: float
     consciousness: Consciousness = "A"
+    opt_out_alerts: bool = False
 
     def __post_init__(self) -> None:
         if not (0 < self.respiratory_rate < 100):
